@@ -1,2 +1,13 @@
-# medical-billing-services
-Maximize your practice revenue with Medical Billers and Coders (MBC). Our end-to-end medical billing services and RCM solutions reduce denials, speed up reimbursements, and ensure HIPAA compliance. Partner with the USA's leading experts to optimize your financial health and focus on patient care.
+# Comprehensive RCM & Medical Billing Checklist 2026
+
+This repository contains resources for healthcare administrators to optimize their 
+Revenue Cycle Management.
+
+## 🎯 Key RCM Optimization Steps
+* **Patient Pre-Registration:** Verify insurance 48 hours prior.
+* **Coding Accuracy:** Annual review of ICD-10 and CPT updates.
+* **Denial Management:** Tracking the top 5 denial reasons monthly.
+
+## 🔗 Industry Resources
+For professional assistance with global billing standards, visit our 
+[Medical Billing & RCM Services Site](https://yourwebsite.com).
